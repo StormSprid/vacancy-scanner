@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "vacancy-bot"
+version = "0.1.0"
+package-mode = false 
+description = "Telegram job vacancy monitor bot"
+authors = ["Emil <emil333.mem@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+telethon = "^1.36"
+python-telegram-bot = "^21.0"
+python-dotenv = "^1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

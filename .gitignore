@@ -1,0 +1,8 @@
+.env
+*.session
+vacancy_bot.db
+
+__pycache__/
+*.py[cod]
+.venv/
+.claude/
